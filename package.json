@@ -1,0 +1,31 @@
+{
+  "name": "lunaciro-typescript-template",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=26.0.0 <27",
+    "pnpm": ">=12"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "lint:staged": "eslint --no-warn-ignored",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check:tools": "sh scripts/check-tools.sh",
+    "prepare": "lefthook install"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "lefthook": "^2.3.3",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
