@@ -1,6 +1,6 @@
 # Hooks are a convenience for fast feedback. CI is the enforcement.
 pre-commit:
-  parallel: false
+  piped: true
   commands:
     tools:
       run: pnpm check:tools

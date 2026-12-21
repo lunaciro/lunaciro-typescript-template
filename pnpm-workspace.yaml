@@ -1,1 +1,6 @@
+# Fail installs on the wrong Node/pnpm version (pnpm 12 reads this, not .npmrc).
 engineStrict: true
+
+# lefthook's postinstall only duplicates the `prepare` script, so skip it.
+allowBuilds:
+  lefthook: false

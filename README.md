@@ -35,7 +35,7 @@ macOS: `brew install gitleaks`. Linux: Homebrew on Linux or a release binary (se
 
 ## Hooks and CI
 
-Hooks give fast feedback; **CI is the enforcement**. pre-commit runs gitleaks, lint and format on staged files; pre-push runs typecheck and tests. CI jobs (use these names as required status checks): `check`, `gitleaks`, `codeql`, `dependency-review`, `audit`, and `snyk` (skipped until a `SNYK_TOKEN` secret exists).
+Hooks give fast feedback; **CI is the enforcement**. pre-commit runs gitleaks, lint and format on staged files; pre-push runs typecheck and tests. CI jobs (use these names as required status checks): `check`, `gitleaks`, `codeql`, `dependency-review`, `audit`, and `snyk` (skipped until a `SNYK_TOKEN` secret exists; don't make it a required check until then).
 
 ## Intentional placeholders
 
