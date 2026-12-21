@@ -1,0 +1,21 @@
+# Hooks are a convenience for fast feedback. CI is the enforcement.
+pre-commit:
+  parallel: false
+  commands:
+    tools:
+      run: pnpm check:tools
+    gitleaks:
+      run: gitleaks git --pre-commit --staged --redact --config .gitleaks.toml
+    lint:
+      glob: '*.{ts,tsx,js,mjs,cjs}'
+      run: pnpm lint:staged {staged_files}
+    format:
+      glob: '*.{ts,tsx,js,mjs,cjs,json,md,yml,yaml}'
+      run: pnpm exec prettier --check --ignore-unknown {staged_files}
+
+pre-push:
+  commands:
+    typecheck:
+      run: pnpm typecheck
+    test:
+      run: pnpm test

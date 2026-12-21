@@ -1,0 +1,10 @@
+title = "lunaciro gitleaks config"
+
+[extend]
+useDefault = true
+
+# Add narrow allowlists here, e.g. a known-safe test fixture. Prefer a path or
+# regex scoped to one file over disabling a rule.
+# [[allowlists]]
+# description = "example"
+# paths = ['''path/to/fixture\.txt''']
