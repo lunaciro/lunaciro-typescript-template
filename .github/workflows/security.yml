@@ -100,7 +100,7 @@ jobs:
         env:
           SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
         with:
-          args: --all-projects --severity-threshold=high
+          args: --all-projects --dev --severity-threshold=high
 
   has-snyk:
     name: has-snyk
