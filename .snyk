@@ -1,0 +1,9 @@
+# Snyk policy: accepted findings. Each needs a reason and an expiry.
+version: v1.25.0
+ignore:
+  SNYK-JS-URIJS-19963963:
+    - '*':
+        reason: >-
+          Dev-only (eslint > ajv > uri-js), no fixed version, no untrusted input reaches it.
+        expires: 2027-03-22T00:00:00.000Z
+patch: {}
